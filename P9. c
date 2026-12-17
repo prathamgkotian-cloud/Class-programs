@@ -1,0 +1,30 @@
+#include<stdio.h>
+void main()
+{
+int a[20],sum=0,esum=0,osum=0,n,i;
+float avg;
+printf("enter the array size");
+scanf("%d",&n);
+printf("enter the array elements\n");
+for(i=0;i<n;i++)
+{
+scanf("%d",&a[i]);
+}
+for(i=0;i<n;i++)
+{
+scanf("%d",&a[i]);
+}
+for(i=0;i<n;i++)
+{
+sum=sum+a[i];
+if((a[i]%2)==0)
+esum=esum+a[i];
+else
+osum=osum+a[i];
+}
+avg=sum/n;
+printf("the sum of all numbers is%d",sum);
+printf("the sum of even numbers is%d",esum);
+printf("the sum of odd number is%d",osum);
+printf("the average of all numbers is%f",avg);
+}  
