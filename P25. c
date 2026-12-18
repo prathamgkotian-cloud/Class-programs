@@ -1,0 +1,9 @@
+#include<stdio.h>
+void main()
+{
+int r,circu;
+printf("enter the circu=");
+scanf("%d",&r);
+circu=2*3.14*r;
+printf("circu is=%d",circu);
+}
