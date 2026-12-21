@@ -1,0 +1,18 @@
+#include <stdio.h>
+#include <math.h>
+
+double distance_2d(double x1, double y1, double x2, double y2)
+{
+    double dx = x2 - x1;
+    double dy = y2 - y1;
+    return sqrt(dx * dx + dy * dy);
+}
+
+int main(void)
+{
+    double x1, y1, x2, y2;
+    printf("Enter x1 y1 x2 y2: ");
+    scanf("%lf %lf %lf %lf", &x1, &y1, &x2, &y2);
+    printf("Distance = %.4lf\n", distance_2d(x1, y1, x2, y2));
+    return 0;
+}
